@@ -6,7 +6,7 @@ so i tought how can i make my friends meet thier doom on thier favorite OS, linu
 
 DOOM terminal it is!
 
-# TASK and Dev process
+# Task and Dev process
 My mission this project is:
 
 - Contenrise DOOM app with GUI and Sound ( Create a container that will be able to output the sound and GUI of the terminal game - container desktop app )
@@ -21,9 +21,9 @@ My mission this project is:
 - Learn Linux administration of Gui and sound componenets
 - GitLab CI
 
-# THE HOW
+# The How
 
-- Source Control: GitLab, monorepo with a feature branch, main branch is production
+- Source Control GitLab, monorepo with a feature branch, main branch is production
 - Terraform to set up the infra, for the staging, dev and production (will work with ubuntu desktop or EC2 with an ubuntu image)
 - Ansibe for the CD, spread the artifact and run it via all machines
 - GitLab CI for the CI , testing, building a new docker image version and pushing to dockerhub
